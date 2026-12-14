@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O. V. Cilia — El último recuerdo / The Last Memory</title>
+<meta name="description" content="O. V. Cilia, autor de la saga de suspenso El último recuerdo (The Last Memory).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#000;--panel:#141414;--line:#2a2a2a;--text:#e9e6e0;--muted:#9a968f;--accent:#c9c5bd}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:'Montserrat',sans-serif;font-weight:300;line-height:1.7}
+  a{color:var(--accent)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  header{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+  .name{letter-spacing:.35em;font-weight:500;font-size:14px}
+  header>div:last-child{display:flex;align-items:center}
+  nav a{color:var(--muted);text-decoration:none;font-size:13px;letter-spacing:.12em;margin-left:22px}
+  nav a:hover{color:var(--text)}
+  .lang{background:none;border:1px solid var(--line);color:var(--text);padding:6px 12px;font:inherit;font-size:12px;letter-spacing:.15em;cursor:pointer;margin-left:22px}
+  .hero{text-align:center;padding:70px 0 60px}
+  .hero img{width:min(420px,80%);display:block;margin:0 auto 34px}
+  .hero h1{font-family:'Crimson Text',serif;font-weight:600;font-size:clamp(40px,7vw,72px);letter-spacing:.08em;line-height:1.1}
+  .hero p{color:var(--muted);font-family:'Crimson Text',serif;font-style:italic;font-size:21px;margin-top:18px}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-family:'Crimson Text',serif;font-weight:600;font-size:34px;letter-spacing:.06em;margin-bottom:28px}
+  .books{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:28px}
+  .book{background:var(--panel);padding:16px;text-align:center}
+  .book img{width:100%;display:block;margin-bottom:14px}
+  .book .t{font-family:'Crimson Text',serif;font-size:19px;line-height:1.3}
+  .book .l{color:var(--muted);font-size:12px;letter-spacing:.15em;margin:6px 0 14px}
+  .btn{display:inline-block;border:1px solid var(--accent);color:var(--text);text-decoration:none;padding:8px 16px;font-size:12px;letter-spacing:.15em}
+  .btn:hover{background:var(--accent);color:var(--bg)}
+  .next{margin-top:40px;background:var(--panel);padding:28px;text-align:center}
+  .next .t{font-family:'Crimson Text',serif;font-size:24px}
+  .next p{color:var(--muted);font-style:italic;font-family:'Crimson Text',serif;font-size:19px}
+  .about{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:start}
+  .about img{width:100%;display:block}
+  .about p{font-size:17px}
+  .contact p{font-size:17px}
+  .mail{font-size:20px;font-family:'Crimson Text',serif}
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:12px;text-align:center;letter-spacing:.1em}
+  [data-en]{display:none}
+  body.en [data-es]{display:none}
+  body.en [data-en]{display:revert}
+  @media(max-width:700px){.about{grid-template-columns:1fr}nav a{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="name">O. V. CILIA</div>
+    <div>
+      <nav>
+        <a href="#libros"><span data-es>LIBROS</span><span data-en>BOOKS</span></a>
+        <a href="#autor"><span data-es>AUTOR</span><span data-en>AUTHOR</span></a>
+        <a href="#contacto"><span data-es>CONTACTO</span><span data-en>CONTACT</span></a>
+      </nav>
+      <button class="lang" onclick="document.body.classList.toggle('en')"><span data-es>ENGLISH</span><span data-en>ESPAÑOL</span></button>
+    </div>
+  </header>
+
+  <div class="hero">
+    <img src="img/simbolo.jpg" alt="">
+    <h1><span data-es>EL ÚLTIMO RECUERDO</span><span data-en>THE LAST MEMORY</span></h1>
+    <p><span data-es>Hay recuerdos que todavía no han sucedido.</span><span data-en>There are memories that haven't happened yet.</span></p>
+  </div>
+
+  <section id="libros">
+    <h2><span data-es>Libro 1 · El heredero</span><span data-en>Book 1 · The Heir</span></h2>
+    <div class="books">
+      <div class="book">
+        <img src="img/libro1_es.jpg" alt="El último recuerdo: Libro 1: El heredero">
+        <div class="t">El último recuerdo</div><div class="l">ESPAÑOL</div>
+        <a class="btn" href="https://www.amazon.com.mx/s?k=El+%C3%BAltimo+recuerdo+O.+V.+Cilia" target="_blank" rel="noopener">AMAZON</a>
+      </div>
+      <div class="book">
+        <img src="img/libro1_en.jpg" alt="The Last Memory: Book 1: The Heir">
+        <div class="t">The Last Memory</div><div class="l">ENGLISH</div>
+        <a class="btn" href="https://www.amazon.com/s?k=The+Last+Memory+O.+V.+Cilia" target="_blank" rel="noopener">AMAZON</a>
+      </div>
+      <div class="book">
+        <img src="img/libro1_de.jpg" alt="Die letzte Erinnerung: Buch 1: Der Erbe">
+        <div class="t">Die letzte Erinnerung</div><div class="l">DEUTSCH</div>
+        <a class="btn" href="https://www.amazon.de/s?k=Die+letzte+Erinnerung+O.+V.+Cilia" target="_blank" rel="noopener">AMAZON</a>
+      </div>
+      <div class="book">
+        <img src="img/libro1_pt.jpg" alt="A Última Lembrança: Livro 1: O Herdeiro">
+        <div class="t">A Última Lembrança</div><div class="l">PORTUGUÊS</div>
+        <a class="btn" href="https://www.amazon.com.br/s?k=A+%C3%9Altima+Lembran%C3%A7a+O.+V.+Cilia" target="_blank" rel="noopener">AMAZON</a>
+      </div>
+    </div>
+    <div class="next">
+      <div class="t"><span data-es>Próximamente · Libro 2: La cacería</span><span data-en>Coming soon · Book 2: The Hunt</span></div>
+      <p><span data-es>¿Y si tu último recuerdo no fuera tuyo?</span><span data-en>What if your last memory wasn't yours?</span></p>
+    </div>
+  </section>
+
+  <section id="autor">
+    <h2><span data-es>El autor</span><span data-en>The author</span></h2>
+    <div class="about">
+      <img src="img/autor.jpg" alt="O. V. Cilia">
+      <div>
+        <p data-es>O. V. Cilia es un autor mexicano. Es el creador de <em>El último recuerdo</em>, una saga de suspenso en seis libros que empieza con <em>El heredero</em>: una cadena de muertes imposibles, un inspector que no olvida nada y un poder escondido dentro de la memoria. Sus historias van de Ginebra a Seúl y de la Ciudad de México a Tokio.</p>
+        <p data-en>O. V. Cilia is a Mexican author. He is the creator of <em>The Last Memory</em>, a six-book thriller saga that begins with <em>The Heir</em>: a chain of impossible deaths, an inspector who forgets nothing, and a power hidden inside memory itself. His stories move between Geneva, Seoul, Mexico City and Tokyo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact">
+    <h2><span data-es>Contacto</span><span data-en>Contact</span></h2>
+    <p><span data-es>Prensa, reseñas, lectores y derechos:</span><span data-en>Press, reviews, readers and rights:</span></p>
+    <p class="mail"><a href="mailto:oviciro@gmail.com">oviciro@gmail.com</a></p>
+  </section>
+
+  <footer>© 2026 O. V. Cilia</footer>
+</div>
+</body>
+</html>
